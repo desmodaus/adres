@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AR/VR портал</title>
+    <script type="module" crossorigin src="/assets/index-l5gIRVps.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BoXiIg0f.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <h1>Портал личной реальности</h1>
+        <p>Выберите режим и взаимодействуйте с 3D-объектами.</p>
+      </header>
+
+      <section class="controls">
+        <div class="mode">
+          <button id="enter-ar" class="primary">Войти в AR</button>
+          <button id="enter-vr" class="primary">Войти в VR</button>
+        </div>
+        <div class="options">
+          <label>
+            Контент
+            <select id="content-select">
+              <option value="items">Товары</option>
+              <option value="cities">Города</option>
+              <option value="landscapes">Ландшафты</option>
+            </select>
+          </label>
+          <button id="load-content" class="secondary">Обновить контент</button>
+        </div>
+      </section>
+
+      <section class="status">
+        <div id="mode-status">Режим: ожидание</div>
+        <div id="content-status">Контент: не загружен</div>
+      </section>
+
+      <section class="canvas-wrap">
+        <canvas id="xr-canvas"></canvas>
+      </section>
+
+      <section class="hint">
+        <p>Для AR/VR нужен поддерживаемый браузер и устройство. Сейчас используются демонстрационные сцены.</p>
+      </section>
+    </div>
+  </body>
+</html>

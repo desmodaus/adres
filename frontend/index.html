@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AR/VR портал</title>
+  </head>
+  <body>
+    <div id="app" class="page">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">new era</span>
+          <span class="brand-sub">Laboratory of perfection</span>
+        </div>
+        <nav class="nav">
+          <a href="#clinic">clinic</a>
+          <a href="#advantages">advantages</a>
+          <a href="#protocols">protocols</a>
+          <a href="#contact">contacts</a>
+        </nav>
+        <button id="open-booking" class="cta">Book now</button>
+      </header>
+
+      <section class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">We don't change — we perfect</p>
+          <h1>NEW ERA</h1>
+          <h2>Clinic of the future</h2>
+          <p class="hero-sub">
+            Integrated aesthetics and regeneration protocols where every stage
+            is monitored in real time and refined to its ideal form.
+          </p>
+          <div class="hero-actions">
+            <button id="open-booking-hero" class="cta primary">Book your transformation</button>
+            <button class="cta ghost">View protocols</button>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-title">Stability</span>
+              <span class="metric-value">99.2%</span>
+            </div>
+            <div class="metric">
+              <span class="metric-title">Precision</span>
+              <span class="metric-value">+48%</span>
+            </div>
+            <div class="metric">
+              <span class="metric-title">Regeneration</span>
+              <span class="metric-value">72 часа</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="glass-card">
+            <p class="glass-title">Book your transformation</p>
+            <div class="glass-line"></div>
+            <div class="glass-line short"></div>
+          </div>
+          <div class="capsule capsule-one"></div>
+          <div class="capsule capsule-two"></div>
+          <div class="orb"></div>
+        </div>
+      </section>
+
+      <section id="clinic" class="clinic">
+        <div class="clinic-header">
+          <p class="eyebrow">the clinic</p>
+          <h3>NEW ERA is not just a clinic. It's a laboratory of perfection.</h3>
+          <p>
+            Each protocol combines bioengineering, digital diagnostics, and
+            neuro-assisted guidance. The result is a form aligned with your
+            ideal template.
+          </p>
+        </div>
+        <div class="clinic-grid">
+          <div class="clinic-card">
+            <h4>Morpho scanning</h4>
+            <p>3D body mapping with micron accuracy for precise calibration.</p>
+          </div>
+          <div class="clinic-card">
+            <h4>Bio correction</h4>
+            <p>Gentle tissue remodeling scenarios without stress overload.</p>
+          </div>
+          <div class="clinic-card">
+            <h4>Sensor control</h4>
+            <p>Continuous monitoring of key indicators in real time.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="statement">
+        <p class="statement-top">Perfection isn't a choice</p>
+        <h3>IT'S YOUR DUTY</h3>
+        <p class="statement-sub">For society, for the future, for yourself.</p>
+      </section>
+
+      <section id="advantages" class="advantages">
+        <div class="advantages-header">
+          <p class="eyebrow">to be better</p>
+          <h3>Protocols that build a new you</h3>
+          <p>We synchronize form, control, and results at every level.</p>
+        </div>
+        <div class="advantages-grid">
+          <article class="adv-card">
+            <h4>Modeling</h4>
+            <p>Personal simulation of change before any procedure begins.</p>
+          </article>
+          <article class="adv-card">
+            <h4>Control</h4>
+            <p>Constant monitoring for absolute safety.</p>
+          </article>
+          <article class="adv-card">
+            <h4>Regeneration</h4>
+            <p>Accelerated recovery and tissue protection.</p>
+          </article>
+          <article class="adv-card">
+            <h4>Precision</h4>
+            <p>Micro-corrections for perfect symmetry.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="protocols" class="protocols">
+        <div class="protocols-card">
+          <h3>Transformation protocol</h3>
+          <p>Choose your level: baseline, enhanced, or absolute.</p>
+          <button class="cta primary">Unlock access</button>
+        </div>
+        <div class="protocols-card accent">
+          <h3>Neuro curator</h3>
+          <p>A personal intelligence monitors the dynamics of results.</p>
+          <button class="cta ghost">Learn more</button>
+        </div>
+      </section>
+
+      <footer id="contact" class="footer">
+        <div>
+          <h4>Order a website</h4>
+          <p>tg: <span>@masha</span> · inst: <span>@masha_curr</span></p>
+        </div>
+        <div class="footer-note">© <span id="year"></span> New Era Lab</div>
+      </footer>
+    </div>
+    <div id="booking-modal" class="modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close="modal"></div>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+        <div class="modal-header">
+          <h3 id="booking-title">Book your transformation</h3>
+          <button class="icon-button" data-close="modal" aria-label="Close">✕</button>
+        </div>
+        <p class="modal-sub">Leave your details. We'll contact you and select the right protocol.</p>
+        <form id="booking-form" class="booking-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="+1 (___) ___-____" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="name@email.com" />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="3" placeholder="What area or goal are you interested in?"></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="cta primary">Send request</button>
+            <button type="button" class="cta ghost" data-close="modal">Cancel</button>
+          </div>
+          <div id="booking-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
